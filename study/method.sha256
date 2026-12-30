@@ -1,0 +1,2 @@
+27c3d0fd61ee37d96a4e4fd91f481756ac9bcb27ba8a403cc60f437f5655b866  method and scorer when the server metrics were first scored
+6f9c595cc8d6ead9f9034c9f8d420a951304646da33fdd9113e4dd409044f1ab  after two fixes: impossible sides are dropped, and 1.0 a week counts as inside a budget of 1
