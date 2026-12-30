@@ -1,0 +1,415 @@
+{
+ "series": 19,
+ "methods": {
+  "alertback": {
+   "incidents": 21,
+   "caught": 16,
+   "within 2 h of the mark": 13,
+   "false": 90,
+   "weeks": 22.3,
+   "noisy": 7,
+   "by chance": 8.6,
+   "false per week": 4.04,
+   "typical minutes after the mark": 0
+  },
+  "tuned to past incidents": {
+   "incidents": 21,
+   "caught": 15,
+   "within 2 h of the mark": 11,
+   "false": 90,
+   "weeks": 22.3,
+   "noisy": 6,
+   "by chance": 7.3,
+   "false per week": 4.04,
+   "typical minutes after the mark": 0
+  },
+  "mean plus or minus 3 sd": {
+   "incidents": 21,
+   "caught": 18,
+   "within 2 h of the mark": 8,
+   "false": 293,
+   "weeks": 22.3,
+   "noisy": 14,
+   "by chance": 14.4,
+   "false per week": 13.15,
+   "typical minutes after the mark": -130
+  },
+  "above the 99th percentile": {
+   "incidents": 21,
+   "caught": 17,
+   "within 2 h of the mark": 6,
+   "false": 225,
+   "weeks": 22.3,
+   "noisy": 14,
+   "by chance": 13.9,
+   "false per week": 10.1,
+   "typical minutes after the mark": -170
+  },
+  "above the highest or below the lowest seen": {
+   "incidents": 21,
+   "caught": 17,
+   "within 2 h of the mark": 11,
+   "false": 104,
+   "weeks": 22.3,
+   "noisy": 8,
+   "by chance": 9.2,
+   "false per week": 4.67,
+   "typical minutes after the mark": 0
+  },
+  "above the 99th percentile for 3 readings": {
+   "incidents": 21,
+   "caught": 6,
+   "within 2 h of the mark": 6,
+   "false": 5,
+   "weeks": 22.3,
+   "noisy": 2,
+   "by chance": 1.3,
+   "false per week": 0.22,
+   "typical minutes after the mark": 10
+  }
+ },
+ "rows": [
+  {
+   "series": "ec2_cpu_utilization_24ae8d",
+   "setting": "above 1.677",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    1,
+    0
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "ec2_cpu_utilization_53ea38",
+   "setting": "above 2.617 or below 1.583",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    1,
+    0,
+    0
+   ],
+   "later": [
+    0,
+    1,
+    2
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "ec2_cpu_utilization_5f5533",
+   "setting": "above 57.31 or below 37.36",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    1,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    24
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "ec2_cpu_utilization_77c1ca",
+   "setting": "above 104",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    0,
+    1,
+    0
+   ],
+   "later": [
+    0,
+    0,
+    0
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "ec2_cpu_utilization_825cc2",
+   "setting": "above 136.8",
+   "margin": 0.5,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    0,
+    1,
+    0
+   ],
+   "later": [
+    0,
+    0,
+    0
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "ec2_cpu_utilization_ac20cd",
+   "setting": "above 59.57",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    0
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "ec2_cpu_utilization_c6585a",
+   "setting": "above 1.608",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    0,
+    0,
+    0
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "ec2_cpu_utilization_fe7f93",
+   "setting": "above 75.74",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    0,
+    1,
+    0
+   ],
+   "later": [
+    1,
+    1,
+    6
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "ec2_disk_write_bytes_1ef3de",
+   "setting": "above 2.021e+08",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    20
+   ],
+   "weeks": 1.17
+  },
+  {
+   "series": "ec2_disk_write_bytes_c0d644",
+   "setting": "above 4.797e+08",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    1,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    1,
+    19
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "ec2_network_in_257a54",
+   "setting": "above 4.415e+06",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    1,
+    0,
+    0
+   ],
+   "later": [
+    0,
+    0,
+    0
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "ec2_network_in_5abac7",
+   "setting": "above 6.186e+06",
+   "margin": 0.1,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    2,
+    0,
+    15
+   ],
+   "weeks": 1.17
+  },
+  {
+   "series": "elb_request_count_8c0756",
+   "setting": "above 442.6",
+   "margin": 0.2,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    0,
+    1,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    0
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "grok_asg_anomaly",
+   "setting": "above 51.57 or below 2.012",
+   "margin": 0.2,
+   "trial kept the budget": true,
+   "learned from": 2,
+   "history": [
+    0,
+    2,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    0
+   ],
+   "weeks": 1.15
+  },
+  {
+   "series": "iio_us-east-1_i-a2eb1cd9_NetworkIn",
+   "setting": "above 6.456e+07",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 2,
+   "history": [
+    0,
+    2,
+    0
+   ],
+   "later": [
+    0,
+    0,
+    0
+   ],
+   "weeks": 0.31
+  },
+  {
+   "series": "rds_cpu_utilization_cc0c53",
+   "setting": "above 8.019 or below 5.055",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    1,
+    0
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "rds_cpu_utilization_e47b3b",
+   "setting": "above 19.41 or below 12.31",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    1,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    3
+   ],
+   "weeks": 1.0
+  },
+  {
+   "series": "cpu_utilization_asg_misconfiguration",
+   "setting": "above 103.6 or below 24.4",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    0
+   ],
+   "weeks": 4.48
+  },
+  {
+   "series": "ec2_request_latency_system_failure",
+   "setting": "above 53.32 or below 37.15",
+   "margin": 0.1,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    3,
+    0,
+    1
+   ],
+   "weeks": 1.0
+  }
+ ]
+}

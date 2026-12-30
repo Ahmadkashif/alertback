@@ -1,0 +1,577 @@
+{
+ "series": 28,
+ "methods": {
+  "alertback": {
+   "incidents": 40,
+   "caught": 27,
+   "within 2 h of the mark": 21,
+   "false": 31,
+   "weeks": 117.4,
+   "noisy": 5,
+   "by chance": 6.0,
+   "false per week": 0.26,
+   "typical minutes after the mark": -10
+  },
+  "tuned to past incidents": {
+   "incidents": 40,
+   "caught": 22,
+   "within 2 h of the mark": 15,
+   "false": 49,
+   "weeks": 117.4,
+   "noisy": 5,
+   "by chance": 6.9,
+   "false per week": 0.42,
+   "typical minutes after the mark": -18
+  },
+  "mean plus or minus 3 sd": {
+   "incidents": 40,
+   "caught": 35,
+   "within 2 h of the mark": 14,
+   "false": 625,
+   "weeks": 117.4,
+   "noisy": 25,
+   "by chance": 22.8,
+   "false per week": 5.32,
+   "typical minutes after the mark": -70
+  },
+  "above the 99th percentile": {
+   "incidents": 40,
+   "caught": 28,
+   "within 2 h of the mark": 11,
+   "false": 564,
+   "weeks": 117.4,
+   "noisy": 24,
+   "by chance": 26.3,
+   "false per week": 4.8,
+   "typical minutes after the mark": -188
+  },
+  "above the highest or below the lowest seen": {
+   "incidents": 40,
+   "caught": 29,
+   "within 2 h of the mark": 21,
+   "false": 84,
+   "weeks": 117.4,
+   "noisy": 12,
+   "by chance": 10.3,
+   "false per week": 0.72,
+   "typical minutes after the mark": -15
+  },
+  "above the 99th percentile for 3 readings": {
+   "incidents": 40,
+   "caught": 17,
+   "within 2 h of the mark": 6,
+   "false": 98,
+   "weeks": 117.4,
+   "noisy": 10,
+   "by chance": 10.0,
+   "false per week": 0.83,
+   "typical minutes after the mark": -210
+  }
+ },
+ "rows": [
+  {
+   "series": "exchange-2_cpc_results",
+   "setting": "above 0.2366 or below 0.01686",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    0,
+    1,
+    0
+   ],
+   "later": [
+    0,
+    0,
+    0
+   ],
+   "weeks": 4.83
+  },
+  {
+   "series": "exchange-2_cpm_results",
+   "setting": "above 0.8296",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    0,
+    1,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    2
+   ],
+   "weeks": 4.83
+  },
+  {
+   "series": "exchange-3_cpc_results",
+   "setting": "above 0.6321 or below 0.01065",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 2,
+   "history": [
+    2,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    1
+   ],
+   "weeks": 4.58
+  },
+  {
+   "series": "exchange-3_cpm_results",
+   "setting": "above 3.156 or below 0.1856",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    0
+   ],
+   "weeks": 4.58
+  },
+  {
+   "series": "exchange-4_cpc_results",
+   "setting": "above 1.833",
+   "margin": 0.3,
+   "trial kept the budget": true,
+   "learned from": 2,
+   "history": [
+    1,
+    1,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    1
+   ],
+   "weeks": 4.89
+  },
+  {
+   "series": "exchange-4_cpm_results",
+   "setting": "above 11.07",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 2,
+   "history": [
+    0,
+    2,
+    0
+   ],
+   "later": [
+    2,
+    0,
+    0
+   ],
+   "weeks": 4.89
+  },
+  {
+   "series": "ambient_temperature_system_failure",
+   "setting": "above 82.81 or below 57.79",
+   "margin": 0.2,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    2,
+    0,
+    0
+   ],
+   "weeks": 21.63
+  },
+  {
+   "series": "machine_temperature_system_failure",
+   "setting": "above 111.3 or below 49.58",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 2,
+   "history": [
+    2,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    1,
+    3
+   ],
+   "weeks": 5.63
+  },
+  {
+   "series": "nyc_taxi",
+   "setting": "above 3.182e+04",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    4,
+    0
+   ],
+   "weeks": 15.36
+  },
+  {
+   "series": "rogue_agent_key_hold",
+   "setting": "above 1.342",
+   "margin": 0.5,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    0,
+    1,
+    0
+   ],
+   "later": [
+    0,
+    1,
+    0
+   ],
+   "weeks": 0.47
+  },
+  {
+   "series": "rogue_agent_key_updown",
+   "setting": "above 302.6",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    0,
+    1,
+    0
+   ],
+   "later": [
+    0,
+    1,
+    0
+   ],
+   "weeks": 1.32
+  },
+  {
+   "series": "TravelTime_387",
+   "setting": "above 3087",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 2,
+   "history": [
+    1,
+    1,
+    0
+   ],
+   "later": [
+    0,
+    1,
+    2
+   ],
+   "weeks": 1.24
+  },
+  {
+   "series": "TravelTime_451",
+   "setting": "above 5855",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    0,
+    1,
+    0
+   ],
+   "later": [
+    0,
+    0,
+    0
+   ],
+   "weeks": 1.07
+  },
+  {
+   "series": "occupancy_6005",
+   "setting": "above 22.23",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    0
+   ],
+   "weeks": 0.59
+  },
+  {
+   "series": "occupancy_t4013",
+   "setting": "above 27.17",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    2,
+    0,
+    0
+   ],
+   "weeks": 0.62
+  },
+  {
+   "series": "speed_6005",
+   "setting": "above 112.3 or below 36.7",
+   "margin": 0.1,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    0
+   ],
+   "weeks": 0.62
+  },
+  {
+   "series": "speed_7578",
+   "setting": "above 84.8 or below 39.2",
+   "margin": 0.1,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    1,
+    0,
+    0
+   ],
+   "later": [
+    3,
+    0,
+    4
+   ],
+   "weeks": 0.28
+  },
+  {
+   "series": "speed_t4013",
+   "setting": "above 77.2 or below 28.8",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 0,
+   "history": [
+    0,
+    0,
+    0
+   ],
+   "later": [
+    2,
+    0,
+    0
+   ],
+   "weeks": 0.62
+  },
+  {
+   "series": "Twitter_volume_AAPL",
+   "setting": "above 2483",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 3,
+   "history": [
+    2,
+    1,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    6
+   ],
+   "weeks": 3.94
+  },
+  {
+   "series": "Twitter_volume_AMZN",
+   "setting": "above 441.6",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 2,
+   "history": [
+    2,
+    0,
+    0
+   ],
+   "later": [
+    0,
+    2,
+    1
+   ],
+   "weeks": 3.93
+  },
+  {
+   "series": "Twitter_volume_CRM",
+   "setting": "above 28.35",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 2,
+   "history": [
+    2,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    5
+   ],
+   "weeks": 3.94
+  },
+  {
+   "series": "Twitter_volume_CVS",
+   "setting": "above 20.4",
+   "margin": 0.2,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    1,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    1,
+    0
+   ],
+   "weeks": 3.93
+  },
+  {
+   "series": "Twitter_volume_FB",
+   "setting": "above 342.3",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    1,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    0
+   ],
+   "weeks": 3.93
+  },
+  {
+   "series": "Twitter_volume_GOOG",
+   "setting": "above 213.2",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 2,
+   "history": [
+    1,
+    1,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    0
+   ],
+   "weeks": 3.93
+  },
+  {
+   "series": "Twitter_volume_IBM",
+   "setting": "above 63",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    1,
+    0,
+    0
+   ],
+   "later": [
+    1,
+    0,
+    6
+   ],
+   "weeks": 3.94
+  },
+  {
+   "series": "Twitter_volume_KO",
+   "setting": "above 557.5",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 1,
+   "history": [
+    0,
+    1,
+    0
+   ],
+   "later": [
+    2,
+    0,
+    0
+   ],
+   "weeks": 3.93
+  },
+  {
+   "series": "Twitter_volume_PFE",
+   "setting": "above 37.8",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 3,
+   "history": [
+    0,
+    3,
+    0
+   ],
+   "later": [
+    0,
+    1,
+    0
+   ],
+   "weeks": 3.93
+  },
+  {
+   "series": "Twitter_volume_UPS",
+   "setting": "above 224.7",
+   "margin": 0.05,
+   "trial kept the budget": true,
+   "learned from": 4,
+   "history": [
+    1,
+    3,
+    0
+   ],
+   "later": [
+    0,
+    1,
+    0
+   ],
+   "weeks": 3.94
+  }
+ ]
+}
